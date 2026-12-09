@@ -1,20 +1,20 @@
 {
-  "name": "chinese_address_country_extractor",
-  "package": "chinese-address-country-extractor",
-  "version": "1.0.0",
-  "title": "مكتبة chinese_address_country_extractor — مكتبة chinese_address_country_extractor للغة APL للغة APL",
-  "description": "مكتبة chinese_address_country_extractor للغة APL. كلمات عربية للغة APL تلف حزمة chinese_address_country_extractor.",
-  "entry": "chinese_address_country_extractor_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "chinese-address-country-extractor"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "chinese_address_country_extractor"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-chinese_address_country_extractor"
+ "name": "chinese_address_country_extractor",
+ "package": "chinese-address-country-extractor",
+ "version": "1.0.0",
+ "title": "مكتبة chinese_address_country_extractor للغة APL",
+ "description": "مكتبة chinese_address_country_extractor للغة APL. كلمات عربية للغة APL تلف حزمة chinese_address_country_extractor.",
+ "entry": "chinese_address_country_extractor_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "chinese-address-country-extractor"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "chinese_address_country_extractor"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-chinese_address_country_extractor"
 }
