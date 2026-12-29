@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة chinese_address_country_extractor للغة APL
 
 مكتبة chinese_address_country_extractor للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `chinese_address_country_extractor`.
